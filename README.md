@@ -1,7 +1,5 @@
 # Victor Durocher
-
-Full-stack developer building AI tooling, iOS packages, and indie SaaS.  
-I focus on production-grade systems: LLM evaluation, RAG pipelines, and native Swift AI integration.
+Mobile developer  
 
 ---
 
